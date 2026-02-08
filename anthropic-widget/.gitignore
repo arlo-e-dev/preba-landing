@@ -1,0 +1,45 @@
+# Android Studio
+*.iml
+.gradle
+.idea/
+local.properties
+.DS_Store
+build/
+captures/
+.externalNativeBuild
+.cxx
+*.apk
+*.ap_
+*.aab
+
+# Gradle
+.gradle/
+build/
+gradle/
+!gradle/wrapper/gradle-wrapper.properties
+
+# Android
+bin/
+gen/
+out/
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Log Files
+*.log
+
+# API Keys (never commit these!)
+api_key.txt
+secrets.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+*.swp
+*.swo
+*~
+.vscode/

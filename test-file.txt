@@ -1,0 +1,4 @@
+Test file from Arlo
+Created: 2026-02-04 14:17 PST
+
+This confirms file sending is working! 🎉

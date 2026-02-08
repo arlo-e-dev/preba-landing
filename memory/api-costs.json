@@ -1,0 +1,71 @@
+{
+  "pricing": {
+    "claude-opus-4-5": {
+      "input": 15.00,
+      "output": 75.00,
+      "cacheRead": 0.50,
+      "cacheWrite": 6.25
+    },
+    "claude-sonnet-4-5": {
+      "input": 3.00,
+      "output": 15.00,
+      "cacheRead": 0.30,
+      "cacheWrite": 3.75
+    },
+    "grok-4": {
+      "input": 3.00,
+      "output": 15.00,
+      "cacheRead": 0.75,
+      "cacheWrite": 0
+    }
+  },
+  "tracking": {
+    "lastUpdated": "2026-02-08T09:58:00-08:00",
+    "todayStart": "2026-02-08T00:00:00-08:00",
+    "today": {
+      "estimatedCost": 0.24,
+      "note": "Morning check - all thresholds OK.",
+      "sessions": {
+        "main": 306744
+      }
+    },
+    "alerts": {
+      "dailyThreshold": 5.00,
+      "weeklyThreshold": 25.00,
+      "monthlyThreshold": 100.00,
+      "spikePercent": 200
+    }
+  },
+  "history": [
+    {
+      "date": "2026-02-06",
+      "estimatedCost": 0.75,
+      "tokens": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 300000,
+        "cacheWrite": 0
+      }
+    },
+    {
+      "date": "2026-02-05",
+      "estimatedCost": 2.50,
+      "tokens": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0
+      }
+    },
+    {
+      "date": "2026-02-04",
+      "estimatedCost": 0.18,
+      "tokens": {
+        "input": 12000,
+        "output": 1500,
+        "cacheRead": 160000,
+        "cacheWrite": 1000
+      }
+    }
+  ]
+}
