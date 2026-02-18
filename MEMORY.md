@@ -28,6 +28,10 @@ _Curated knowledge worth keeping. Updated periodically from daily notes._
   - **Auth method:** `gh` CLI with device auth token (keyring), scopes: gist, read:org, repo
   - **Git push works** via `gh auth setup-git` HTTPS credential helper
   - **SSH key:** `~/.ssh/id_ed25519` (not added to GitHub yet, not needed since gh works)
+  - **Workspace Backup Repo:** https://github.com/arlo-e-dev/arlo-workspace (private)
+    - Eddie added as collaborator
+    - Auto-backups: 10 AM & 6 PM PST daily via cron
+    - Script: `/home/arlo/.openclaw/workspace/backup.sh`
 - **Eddie's email:** Eddie@eddiejorden.tech (for testing)
 - **Eddie's GitHub:** EddieJorden
 
