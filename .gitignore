@@ -1,0 +1,41 @@
+# Node modules
+node_modules/
+.npm/
+
+# Environment files (sensitive)
+.env
+.env.local
+.env*.local
+
+# OpenClaw session data
+.openclaw/
+
+# Large project directories (have their own repos)
+edi-crm/
+kanban-server/
+eddie-portfolio/
+eddie-portfolio-modern/
+rateswipe/
+equipfix-ai/
+anthropic-widget/
+kanban-app/
+edi-crm-deploy/
+edi-crm-work/
+
+# Build artifacts
+.next/
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*~
