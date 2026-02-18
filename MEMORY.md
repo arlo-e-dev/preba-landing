@@ -25,6 +25,9 @@ _Curated knowledge worth keeping. Updated periodically from daily notes._
   - **SMTP Setup:** ✅ Working via Python script (`workspace/send_test_email.py`)
   - **Config:** himalaya config created at `~/.config/himalaya/config.toml`
 - **GitHub:** arlo-e-dev (password: ArloDevSecure2026!)
+  - **Auth method:** `gh` CLI with device auth token (keyring), scopes: gist, read:org, repo
+  - **Git push works** via `gh auth setup-git` HTTPS credential helper
+  - **SSH key:** `~/.ssh/id_ed25519` (not added to GitHub yet, not needed since gh works)
 - **Eddie's email:** Eddie@eddiejorden.tech (for testing)
 - **Eddie's GitHub:** EddieJorden
 
@@ -38,11 +41,51 @@ _Curated knowledge worth keeping. Updated periodically from daily notes._
 - Redeploy: `cd kanban-server && flyctl deploy`
 - Features: drag-drop, status tracking, blocked/stuck markers, timestamps, assignees
 
-### EDI CRM (2026-02-04)
+### EDI CRM
+- **Production:** https://edi-crm.com (LIVE ✅)
 - **GitHub:** https://github.com/EddieJorden/edi-crm (private, Eddie's repo)
 - **Description:** EDI Audiology CRM System - Complete CRM for audiology calibration business
-- **My access:** Collaborator with write permissions (accepted invite 2026-02-04)
-- **Security status:** No branch protection or CI/CD set up yet - recommended Eddie add branch protection requiring PR approvals
+- **My access:** Collaborator with write permissions
+- **Database:** Supabase (project: jpriyxeimjgckijdmazq)
+  - **Connection:** Session Pooler (port 5432) works for Vercel
+  - **Important:** Transaction Pooler (port 6543) does NOT work despite Supabase docs suggesting it's for serverless
+  - **Format:** `postgresql://postgres.jpriyxeimjgckijdmazq:[PASSWORD]@aws-1-us-east-1.pooler.supabase.com:5432/postgres?pgbouncer=true`
+- **Deployment:** Vercel (automatic from **`develop`** branch, NOT `main`!)
+  - **CRITICAL:** Always merge/push to `develop` for production deploys
+  - Workflow: Make changes → commit to `main` → merge `main` into `develop` → push `develop`
+- **Auth fixed:** 2026-02-07 after 3.5 hours debugging wrong pooler type
+- **Site password:** `*Vb4h5bvMKJ#pWDZ2nTMS$km` (dev/testing gate)
+- **Redirect loop fix:** 2026-02-18 - changed router.push to window.location.href for cookie race condition
+
+## Technical Lessons
+
+### Supabase + Vercel Connection (2026-02-07)
+- **Session Pooler works for Vercel** - use port 5432, not Transaction Pooler (6543)
+- Supabase UI says "Transaction pooler for serverless" but it doesn't work (possibly free tier limitation)
+- Always test database connections locally before deploying to production
+- Password resets in Supabase require clicking "Save" button - just generating doesn't apply it
+- Both poolers are IPv4 compatible, so that's not the deciding factor
+- Connection string needs `?pgbouncer=true` parameter for Prisma compatibility
+
+### Debugging Strategy
+- When stuck on authentication, verify credentials work locally first
+- Test all variations systematically (don't assume documentation is complete)
+- Check both obvious issues (password, username) AND less obvious ones (pooler type, settings)
+- Use diagnostic endpoints in production to expose detailed errors
+- Document failures as thoroughly as successes - they teach more
+
+### Deployment Workflow (CRITICAL) ⚠️
+- **NEVER say "it will be live in 1-2 minutes" without verifying!**
+- EDI CRM: Vercel watches `develop`, not `main`
+- Workflow: 
+  1. Make changes on any branch → commit
+  2. Push to `develop` 
+  3. **ALWAYS run `vercel --prod --yes`** (don't rely on auto-deploy)
+  4. Wait for "Aliased: https://edi-crm.com" message (~30-50s)
+  5. Verify with `vercel ls | head -5` (should show "Xs" or "Xm" age, not "Xh")
+  6. THEN tell Eddie it's live with proof
+- **Why:** GitHub → Vercel webhooks are unreliable; manual deploy always works
+- See: `/home/arlo/.openclaw/workspace/memory/deployment-workflow.md` for full details
 
 ## Notes
 

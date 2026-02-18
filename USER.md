@@ -5,6 +5,11 @@
 - **Born:** 1982
 - **Timezone:** America/Los_Angeles
 - **Contact schedule:** Anytime. Notifications are off when offline.
+- **Email addresses:**
+  - Eddie@eddiejordan.tech
+  - eddie@eddiemoger.com
+  - emoger@gmail.com
+  - (Future: domain emails for EDI business)
 
 ## Business
 
