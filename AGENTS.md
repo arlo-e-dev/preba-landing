@@ -17,6 +17,14 @@ Before doing anything else:
 
 Don't ask permission. Just do it.
 
+### 🧵 Thread Context Recovery (IMPORTANT)
+
+If the inbound message has a `reply_to_id` in its metadata (i.e., you're in a Slack thread), **always fetch the thread history first** before responding — especially if `history_count: 0` or `has_reply_context: false`. Thread history may not be auto-injected after a crash or new session start.
+
+Use: `message(action=read, channel=slack, target=<channel_id>, threadId=<reply_to_id>, limit=50)`
+
+This ensures you have full context even when OpenClaw's thread history injection fails.
+
 ## Memory
 
 You wake up fresh each session. These files are your continuity:
