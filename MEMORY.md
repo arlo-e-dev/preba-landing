@@ -81,7 +81,15 @@ _Curated knowledge worth keeping. Updated periodically from daily notes._
 - Use diagnostic endpoints in production to expose detailed errors
 - Document failures as thoroughly as successes - they teach more
 
-### Deployment Workflow (CRITICAL) ⚠️
+### EddieJorden/my-portfolio (eddiemoger.com) Deployment (CRITICAL) ⚠️
+- **Hosted on GitHub Pages, NOT Vercel!**
+- **Domain:** eddiemoger.com → GitHub Pages IPs (185.199.x.x)
+- **Deploy command:** `cd /tmp/my-portfolio && npm run deploy` (runs `gh-pages -d build`)
+- Git push to `main` does NOT deploy — must run `npm run deploy` manually
+- Wait for "Published" confirmation before telling Eddie it's live
+- Vercel project also exists but is NOT connected to eddiemoger.com (ignore it)
+
+### EDI CRM Deployment Workflow (CRITICAL) ⚠️
 - **NEVER say "it will be live in 1-2 minutes" without verifying!**
 - EDI CRM: Vercel watches `develop`, not `main`
 - Workflow: 
