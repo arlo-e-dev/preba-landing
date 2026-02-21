@@ -60,7 +60,7 @@ _Curated knowledge worth keeping. Updated periodically from daily notes._
 - **Auth fixed:** 2026-02-07 after 3.5 hours debugging wrong pooler type
 - **Site password:** `*Vb4h5bvMKJ#pWDZ2nTMS$km` (dev/testing gate)
 - **Redirect loop fix:** 2026-02-18 - changed router.push to window.location.href for cookie race condition
-- **Latest commit:** `260730c` (2026-02-20) — Phase 10 Group Messaging complete
+- **Latest commit:** `0456c9a` (2026-02-20) — Fix: appointment detail "Invalid Date" (scheduledDate → startTime)
 - **Build phases complete:** 6 (Activity Drawer), 7 (PWA Push — files exist, VAPID keys still needed), 8 (Mobile CSS), 9 (Change Orders), 10 (Group Messaging)
 - **VAPID keys TODO:** Eddie must add `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_EMAIL` to Vercel — generate with `npx web-push generate-vapid-keys`
 
