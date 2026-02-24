@@ -28,7 +28,7 @@ export default function Home() {
             <span className="gradient-teal">wherever you go.</span>
           </h1>
           <p className={styles.heroSub}>
-            Privy gives you instant access to verified, rated public restrooms near you.
+            Preba gives you instant access to verified, rated public restrooms near you.
             Business owners earn revenue. You get peace of mind.
           </p>
           <div className={styles.heroCTAs}>
@@ -57,8 +57,8 @@ export default function Home() {
             </div>
             <div className={styles.statDiv} />
             <div className={styles.stat}>
-              <span className={styles.statNum}>2 min</span>
-              <span className={styles.statLabel}>avg time to find one</span>
+              <span className={styles.statNum}>0.3 mi</span>
+              <span className={styles.statLabel}>avg distance to nearest</span>
             </div>
           </div>
         </div>
@@ -103,7 +103,7 @@ export default function Home() {
                   <li>Finally find one that's open — and immediately regret it</li>
                   <li>Your elderly parent or kid can't wait any longer</li>
                 </ul>
-                <div className={styles.sceneTagline}>Privy ends this.</div>
+                <div className={styles.sceneTagline}>Preba ends this.</div>
               </div>
             </div>
           </div>
@@ -116,11 +116,11 @@ export default function Home() {
           <p className="section-label" style={{ textAlign: 'center' }}>How It Works</p>
           <h2 style={{ textAlign: 'center', marginBottom: '12px' }}>Simple as 1, 2, 3.</h2>
           <p style={{ textAlign: 'center', maxWidth: '500px', margin: '0 auto 60px' }}>
-            Privy connects people who need clean restrooms with businesses that have them.
+            Preba connects people who need clean restrooms with businesses that have them.
           </p>
           <div className={styles.stepsGrid}>
             {[
-              { num: '01', icon: '📱', title: 'Open the app', desc: 'Privy shows you a live map of clean, verified restrooms near you — rated by real users.' },
+              { num: '01', icon: '📱', title: 'Open the app', desc: 'Preba shows you a live map of clean, verified restrooms near you — rated by real users.' },
               { num: '02', icon: '🔑', title: 'Unlock instantly', desc: 'Tap to unlock. Your subscription sends the door code or QR code to your phone in seconds.' },
               { num: '03', icon: '🚻', title: 'Use & rate', desc: 'Use the restroom, then leave a quick cleanliness rating. Takes 5 seconds. Keeps everyone accountable.' },
               { num: '04', icon: '✅', title: 'Business earns', desc: "The business owner earns per unlock. Clean bathrooms = more revenue. It's a closed loop." },
@@ -207,7 +207,7 @@ export default function Home() {
                   <Logo size={32} />
                   <div>
                     <strong>Blue Bottle Coffee — Hayes St</strong>
-                    <p style={{ fontSize: '0.82rem', color: 'var(--muted)' }}>Your Privy dashboard</p>
+                    <p style={{ fontSize: '0.82rem', color: 'var(--muted)' }}>Your Preba dashboard</p>
                   </div>
                 </div>
                 <div className={styles.bizStats}>
@@ -232,12 +232,12 @@ export default function Home() {
               <p className="section-label">For Business Owners</p>
               <h2>Turn your restroom into a <span className="gradient-teal">revenue stream.</span></h2>
               <p style={{ marginTop: '1rem' }}>
-                List your restroom on Privy for free. Earn $0.40 per unlock, drive foot traffic,
+                List your restroom on Preba for free. Earn $0.40 per unlock, drive foot traffic,
                 and let your cleanliness reputation attract more customers.
               </p>
               <div className={styles.bizBenefits}>
                 {[
-                  ['💰', 'Earn per unlock', 'Every time a Privy user unlocks your restroom, you earn. 1,000 unlocks/month = ~$400.'],
+                  ['💰', 'Earn per unlock', 'Every time a Preba user unlocks your restroom, you earn. 1,000 unlocks/month = ~$400.'],
                   ['🚶', 'Drive foot traffic', 'Users walk into your business. 20–30% make a purchase. Turn a cost center into a marketing channel.'],
                   ['🧼', 'Cleanliness incentive', 'Higher ratings = more unlocks = more revenue. Your staff has a real reason to keep it clean.'],
                   ['📊', 'Business dashboard', 'Track unlocks, revenue, ratings, and issues — all in one clean dashboard.'],
@@ -268,7 +268,7 @@ export default function Home() {
             <p className="section-label">Trust & Accountability</p>
             <h2>Cleanliness you can count on.</h2>
             <p style={{ maxWidth: '560px', margin: '1rem auto 0' }}>
-              Every restroom on Privy is rated after every use. Bad ratings trigger automatic
+              Every restroom on Preba is rated after every use. Bad ratings trigger automatic
               alerts to business owners. Chronic offenders get delisted.
             </p>
           </div>
@@ -276,7 +276,7 @@ export default function Home() {
             {[
               { icon: '⭐', title: 'Real-time ratings', desc: 'Every user rates cleanliness, safety, and supplies after each visit. Ratings update in real-time.' },
               { icon: '🚨', title: 'Instant issue reports', desc: 'Users can flag issues — no soap, broken lock, paper out — with one tap. Owners are notified immediately.' },
-              { icon: '🏆', title: 'Privy Certified', desc: 'Businesses that maintain 4.5+ ratings get a "Privy Certified Clean" badge that appears on Google Maps and Yelp.' },
+              { icon: '🏆', title: 'Preba Certified', desc: 'Businesses that maintain 4.5+ ratings get a "Preba Certified Clean" badge that appears on Google Maps and Yelp.' },
               { icon: '🚫', title: 'Zero-tolerance policy', desc: 'Drop below 3.0 for 30 days and your listing is suspended until issues are resolved.' },
               { icon: '📸', title: 'Photo verification', desc: 'Monthly photo audits confirm restrooms look as advertised. No bait-and-switch.' },
               { icon: '🔒', title: 'Access control', desc: 'Time-limited codes prevent loitering and abuse. Each code expires after a single use.' },
@@ -297,7 +297,7 @@ export default function Home() {
           <p className="section-label" style={{ textAlign: 'center' }}>Pricing</p>
           <h2 style={{ textAlign: 'center', marginBottom: '12px' }}>Less than one bad coffee.</h2>
           <p style={{ textAlign: 'center', maxWidth: '480px', margin: '0 auto 56px' }}>
-            Privy costs less per month than a single Starbucks drink. And it'll save you from far worse situations.
+            Preba costs less per month than a single Starbucks drink. And it'll save you from far worse situations.
           </p>
           <div className={styles.pricingGrid}>
             <div className={styles.pricingCard}>
@@ -319,7 +319,7 @@ export default function Home() {
 
             <div className={`${styles.pricingCard} ${styles.pricingFeatured}`}>
               <div className={styles.pricingBadge}>Most Popular</div>
-              <div className={styles.pricingTier}>Privy+</div>
+              <div className={styles.pricingTier}>Preba+</div>
               <div className={styles.pricingPrice}>$4.99<span>/mo</span></div>
               <p className={styles.pricingDesc}>Unlimited access to clean restrooms in all supported cities.</p>
               <ul className={styles.pricingFeatures}>
@@ -340,11 +340,11 @@ export default function Home() {
               <div className={styles.pricingPrice}>Free<span> to list</span></div>
               <p className={styles.pricingDesc}>List your restroom and earn. We take 20% of each unlock.</p>
               <ul className={styles.pricingFeatures}>
-                <li>✅ Free listing on Privy map</li>
+                <li>✅ Free listing on Preba map</li>
                 <li>✅ Earn ~$0.40 per unlock</li>
                 <li>✅ Business dashboard</li>
                 <li>✅ Issue alert notifications</li>
-                <li>✅ Privy Certified badge eligible</li>
+                <li>✅ Preba Certified badge eligible</li>
                 <li>✅ Monthly revenue payouts</li>
               </ul>
               <Link to="/coming-soon?type=business" className="btn btn-orange" style={{ width: '100%', justifyContent: 'center', marginTop: '24px' }}>
@@ -366,9 +366,9 @@ export default function Home() {
             <div className={styles.whyCards}>
               {[
                 { icon: '🏙️', title: 'Cities are failing', desc: 'Major US cities have cut public restroom budgets by 30–40% since 2020. The gap is real and growing.' },
-                { icon: '📱', title: 'Behavior is there', desc: 'Post-COVID, 71% of Americans say they avoid using public restrooms entirely — a habit Privy can change with trust.' },
+                { icon: '📱', title: 'Behavior is there', desc: 'Post-COVID, 71% of Americans say they avoid using public restrooms entirely — a habit Preba can change with trust.' },
                 { icon: '💼', title: 'Businesses need traffic', desc: 'Foot traffic in urban retail is down 22% since 2019. A reason to walk in — even just for a restroom — is a lever.' },
-                { icon: '🤖', title: 'AI-driven ops', desc: 'Privy uses AI for route optimization, cleanliness prediction, and demand forecasting. Near-zero marginal overhead.' },
+                { icon: '🤖', title: 'AI-driven ops', desc: 'Preba uses AI for route optimization, cleanliness prediction, and demand forecasting. Near-zero marginal overhead.' },
               ].map(w => (
                 <div key={w.title} className={styles.whyCard}>
                   <span>{w.icon}</span>
@@ -388,7 +388,7 @@ export default function Home() {
         <div className="container">
           <div className={styles.footerCTAInner}>
             <Logo size={52} />
-            <h2>Be first. Be Privy.</h2>
+            <h2>Be first. Be Preba.</h2>
             <p>
               We're launching in the Bay Area. Sign up early to get 3 months free, lock in founding member pricing,
               and help us build the cleanest city in America.
@@ -412,12 +412,12 @@ export default function Home() {
           <div className={styles.footerRow}>
             <div className={styles.footerBrand}>
               <Logo size={30} />
-              <span>Privy</span>
+              <span>Preba</span>
             </div>
             <p className={styles.footerMeta}>
               Launching Bay Area, CA · AI-dispatched access · Community-rated cleanliness
             </p>
-            <p className={styles.footerCopy}>© 2025 Privy. All rights reserved.</p>
+            <p className={styles.footerCopy}>© 2025 Preba. All rights reserved.</p>
           </div>
         </div>
       </footer>

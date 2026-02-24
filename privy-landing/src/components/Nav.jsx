@@ -23,7 +23,7 @@ export default function Nav() {
       <div className={`container ${styles.inner}`}>
         <Link to="/" className={styles.brand}>
           <Logo size={38} />
-          <span className={styles.brandName}>Privy</span>
+          <span className={styles.brandName}>Preba</span>
         </Link>
 
         <div className={`${styles.links} ${menuOpen ? styles.open : ''}`}>
