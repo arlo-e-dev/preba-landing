@@ -53,12 +53,12 @@ export default function Home() {
             <div className={styles.statDiv} />
             <div className={styles.stat}>
               <span className={styles.statNum}>⭐ 4.8+</span>
-              <span className={styles.statLabel}>avg cleanliness rating</span>
+              <span className={styles.statLabel}>projected cleanliness rating</span>
             </div>
             <div className={styles.statDiv} />
             <div className={styles.stat}>
               <span className={styles.statNum}>0.3 mi</span>
-              <span className={styles.statLabel}>avg distance to nearest</span>
+              <span className={styles.statLabel}>target avg distance to nearest</span>
             </div>
           </div>
         </div>
@@ -73,7 +73,7 @@ export default function Home() {
               <p className="section-label">The Problem</p>
               <h2>Public restrooms in America are <span className="gradient-orange">a crisis.</span></h2>
               <p style={{ marginTop: '1.25rem', fontSize: '1.1rem' }}>
-                San Francisco has 1 public restroom per 1,700 residents. New York, 1 per 2,300.
+                San Francisco has just 26 public restrooms per 100,000 residents — 1 per 3,800 people. New York City fares even worse, with 1 per 7,800 residents.
                 The ones that exist? Often locked, vandalized, or just disgusting.
               </p>
               <p style={{ marginTop: '1rem' }}>
@@ -85,11 +85,11 @@ export default function Home() {
               <div className={styles.problemStats}>
                 <div className={styles.pStat}>
                   <span>84%</span>
-                  <p>of Americans say finding a clean public restroom is a serious problem in cities</p>
+                  <p>of Americans say a dirty or poorly stocked restroom damages a business's image — and many won't return (Bradley Corp)</p>
                 </div>
                 <div className={styles.pStat}>
-                  <span>$80B</span>
-                  <p>annual productivity loss from inadequate public sanitation infrastructure in the US</p>
+                  <span>1 in 3</span>
+                  <p>consumers have cut shopping trips short specifically to avoid having to use a public restroom</p>
                 </div>
               </div>
             </div>
@@ -365,9 +365,9 @@ export default function Home() {
             </div>
             <div className={styles.whyCards}>
               {[
-                { icon: '🏙️', title: 'Cities are failing', desc: 'Major US cities have cut public restroom budgets by 30–40% since 2020. The gap is real and growing.' },
-                { icon: '📱', title: 'Behavior is there', desc: 'Post-COVID, 71% of Americans say they avoid using public restrooms entirely — a habit Preba can change with trust.' },
-                { icon: '💼', title: 'Businesses need traffic', desc: 'Foot traffic in urban retail is down 22% since 2019. A reason to walk in — even just for a restroom — is a lever.' },
+                { icon: '🏙️', title: 'Cities are failing', desc: 'Major US cities have stalled or cut public restroom programs since 2020 while demand for clean, accessible facilities keeps growing.' },
+                { icon: '📱', title: 'Behavior is there', desc: 'Post-COVID, 80% of Americans say they are now more conscious of germs in public restrooms — a trust problem Preba solves. (Bradley Corp)' },
+                { icon: '💼', title: 'Businesses need traffic', desc: 'Foot traffic in urban retail is down significantly since 2019. A reason to walk in — even just for a restroom — is a real lever.' },
                 { icon: '🤖', title: 'AI-driven ops', desc: 'Preba uses AI for route optimization, cleanliness prediction, and demand forecasting. Near-zero marginal overhead.' },
               ].map(w => (
                 <div key={w.title} className={styles.whyCard}>
