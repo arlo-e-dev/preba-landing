@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Nav from '../components/Nav'
+import Logo from '../components/Logo'
 import { useEffect, useRef, useState } from 'react'
 import styles from './Home.module.css'
 
@@ -41,9 +42,11 @@ function StatCard({ value, label, source }) {
 function StepCard({ num, icon, title, desc }) {
   return (
     <div className={styles.stepCard}>
-      <div className={styles.stepNum}>{num}</div>
-      <div className={styles.stepIcon}>{icon}</div>
-      <h4>{title}</h4>
+      <div className={styles.stepCardHeader}>
+        <div className={styles.stepNum}>{num}</div>
+        <div className={styles.stepIcon}>{icon}</div>
+        <h4>{title}</h4>
+      </div>
       <p>{desc}</p>
     </div>
   )
@@ -74,6 +77,10 @@ export default function Home() {
         </div>
         <div className="container">
           <div className={styles.heroInner}>
+            <div className={styles.heroBrand}>
+              <Logo size={56} />
+              <span className={styles.heroBrandName}>SwingBy</span>
+            </div>
             <div className={styles.heroBadge}>
               <span className={styles.badgeDot} />
               Now Recruiting Founding Drivers · Bay Area, CA
@@ -186,7 +193,7 @@ export default function Home() {
                 </h3>
                 <div className={styles.steps}>
                   <StepCard num="1" icon="📱" title="Open the app" desc="Schedule a pickup in under 60 seconds. Select your carrier (Amazon, UPS, USPS, FedEx), drop-off location, and preferred time window." />
-                  <StepCard num="2" icon="🚗" title="Driver swings by" desc="A verified, rated SwingBy driver arrives at your door within your chosen window. They scan your package and take custody." />
+                  <StepCard num="2" icon="🚗" title="Driver comes to you" desc="A verified, rated SwingBy driver arrives at your door within your chosen window. They scan your package and take custody." />
                   <StepCard num="3" icon="📍" title="Track it live" desc="Real-time GPS tracking shows your package moving from your door to the carrier. You get a drop-off confirmation with timestamp." />
                   <StepCard num="4" icon="✅" title="Done. Carry on." desc="Carrier tracking number is linked automatically. Your return is in the system. You never left your desk." />
                 </div>
@@ -542,7 +549,7 @@ export default function Home() {
         <div className="container">
           <div className={styles.footerInner}>
             <div>
-              <div className={styles.footerBrand}>SwingBy</div>
+              <Logo size={48} />
               <p style={{ color: 'var(--gray-500)', fontSize: '0.9rem', maxWidth: '240px', lineHeight: 1.6 }}>
                 AI-powered crowdsourced package pickup. Bay Area, CA. Coming 2025.
               </p>

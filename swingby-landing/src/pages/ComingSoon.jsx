@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import Logo from '../components/Logo'
+
 import styles from './ComingSoon.module.css'
 
 const typeConfig = {
@@ -84,8 +85,7 @@ export default function ComingSoon() {
 
         {/* Logo */}
         <div className={styles.logoWrap}>
-          <Logo size={64} />
-          <span className={styles.logoName}>SwingBy</span>
+          <Logo size={56} />
         </div>
 
         {/* Main card */}

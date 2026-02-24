@@ -37,6 +37,15 @@ _Curated knowledge worth keeping. Updated periodically from daily notes._
 
 ## Projects
 
+### LoopBox Landing Page ⚠️ DO NOT CONFUSE WITH OTHER PROJECTS
+- **Live URL:** https://arlo-e-dev.github.io/swingby-landing/ ← THIS IS THE ONE WE WORK ON
+- **GitHub repo:** https://github.com/arlo-e-dev/swingby-landing
+- **Hosting:** GitHub Pages (deployed via `npm run deploy` → `gh-pages -d dist`)
+- **Local source:** `/home/arlo/.openclaw/workspace/swingby-landing/`
+- **Stack:** React + Vite, static site
+- **Deploy command:** `cd /home/arlo/.openclaw/workspace/swingby-landing && npm run build && npm run deploy`
+- **Note:** Repo folder is named `swingby-landing` (old name) but the product is **LoopBox**. Do not confuse with hauly-landing or other projects.
+
 ### Kanban Board (2026-02-04)
 - **Live:** https://kanban-server.fly.dev/ (full-stack on Fly.io)
 - **GitHub:** https://github.com/arlo-e-dev/eddie-kanban

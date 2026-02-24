@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Logo from '../components/Logo'
+
 import styles from './BusinessModel.module.css'
 
 export default function BusinessModel() {
@@ -16,7 +17,6 @@ export default function BusinessModel() {
       <nav className={styles.nav}>
         <Link to="/" className={styles.brand}>
           <Logo size={32} />
-          <span>SwingBy</span>
         </Link>
         <Link to="/coming-soon?type=investor" className="btn btn-orange" style={{ padding: '0.6rem 1.4rem', fontSize: '0.9rem' }}>
           Request Deck →
@@ -309,7 +309,7 @@ export default function BusinessModel() {
                 <li>Target: 500 pickups/month</li>
                 <li>Platform revenue: ~$4K/month</li>
                 <li>Cost: Engineering + infra only</li>
-                <li>Goal: LTV/CAC > 3x</li>
+                <li>Goal: LTV/CAC &gt; 3x</li>
               </ul>
             </div>
             <div className={styles.pathCard} style={{ borderColor: 'rgba(0, 212, 255, 0.25)' }}>

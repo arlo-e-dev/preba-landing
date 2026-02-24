@@ -37,4 +37,11 @@ Skills are shared. Your setup is yours. Keeping them apart means you can update 
 
 ---
 
+## Screenshot Preferences
+
+- **Always use mobile viewport** (390×844) for UI screenshots — better resolution, easier to read on phone
+- **Never send full-page tall screenshots** — they render tiny/low-res in Slack
+- Screenshot just the relevant section (hero, nav, etc.) not the whole page
+- After resizing to mobile, reload the page fresh before screenshotting
+
 Add whatever helps you do your job. This is your cheat sheet.

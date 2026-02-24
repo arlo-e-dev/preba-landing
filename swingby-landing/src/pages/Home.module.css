@@ -35,7 +35,7 @@
   left: -200px;
   width: 700px;
   height: 700px;
-  background: radial-gradient(circle, rgba(0, 212, 255, 0.15) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(41, 121, 255, 0.15) 0%, transparent 70%);
   border-radius: 50%;
   animation: pulse 6s ease-in-out infinite;
 }
@@ -46,7 +46,7 @@
   right: -100px;
   width: 600px;
   height: 600px;
-  background: radial-gradient(circle, rgba(255, 107, 53, 0.12) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(41, 121, 255, 0.12) 0%, transparent 70%);
   border-radius: 50%;
   animation: pulse 6s ease-in-out 3s infinite;
 }
@@ -71,12 +71,30 @@
   max-width: 800px;
 }
 
+.heroBrand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.8rem;
+}
+
+.heroBrandName {
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #00D4FF 0%, #4F8EF7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
 .heroBadge {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: rgba(0, 212, 255, 0.1);
-  border: 1px solid rgba(0, 212, 255, 0.3);
+  background: rgba(41, 121, 255, 0.1);
+  border: 1px solid rgba(41, 121, 255, 0.3);
   border-radius: 50px;
   padding: 0.5rem 1.2rem;
   font-size: 0.85rem;
@@ -190,7 +208,7 @@
 }
 
 .statCard:hover {
-  border-color: rgba(0, 212, 255, 0.3);
+  border-color: rgba(41, 121, 255, 0.3);
   transform: translateY(-4px);
 }
 
@@ -223,8 +241,8 @@
   display: flex;
   align-items: flex-start;
   gap: 2rem;
-  background: rgba(0, 212, 255, 0.05);
-  border: 1px solid rgba(0, 212, 255, 0.15);
+  background: rgba(41, 121, 255, 0.05);
+  border: 1px solid rgba(41, 121, 255, 0.15);
   border-radius: 16px;
   padding: 2.5rem;
 }
@@ -270,9 +288,14 @@
 }
 
 .stepCard {
-  display: grid;
-  grid-template-columns: 28px 40px 1fr;
-  align-items: start;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.stepCardHeader {
+  display: flex;
+  align-items: center;
   gap: 0.8rem;
 }
 
@@ -288,24 +311,32 @@
   font-weight: 800;
   color: var(--navy);
   flex-shrink: 0;
-  margin-top: 2px;
 }
 
 .stepIcon {
   font-size: 1.5rem;
   line-height: 1;
+  flex-shrink: 0;
 }
 
 .stepCard h4 {
   font-size: 1rem;
   font-weight: 600;
-  margin-bottom: 0.25rem;
+  margin-bottom: 0;
 }
 
 .stepCard p {
   color: var(--gray-300);
   font-size: 0.875rem;
   line-height: 1.6;
+  padding-left: calc(28px + 40px + 1.6rem); /* indent under num+icon */
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .stepCard p {
+    padding-left: 0; /* full width on mobile */
+  }
 }
 
 /* ── WHY NOW ─────────────────────────────────────────────────────────────── */
@@ -340,7 +371,7 @@
 
 /* ── SHIPPERS ────────────────────────────────────────────────────────────── */
 .shipperSection {
-  background: rgba(0, 212, 255, 0.02);
+  background: rgba(41, 121, 255, 0.02);
 }
 
 .twoColText {
@@ -410,8 +441,8 @@
 }
 
 .tierFeatured {
-  border-color: rgba(255, 107, 53, 0.4);
-  background: rgba(255, 107, 53, 0.06);
+  border-color: rgba(41, 121, 255, 0.4);
+  background: rgba(41, 121, 255, 0.06);
   position: relative;
 }
 
@@ -468,12 +499,12 @@
 
 /* ── DRIVERS ─────────────────────────────────────────────────────────────── */
 .driverSection {
-  background: rgba(255, 107, 53, 0.03);
+  background: rgba(41, 121, 255, 0.03);
 }
 
 .earningsCard {
   background: rgba(255,255,255,0.04);
-  border: 1px solid rgba(255, 107, 53, 0.2);
+  border: 1px solid rgba(41, 121, 255, 0.2);
   border-radius: 20px;
   padding: 2.5rem;
   margin-bottom: 3rem;
@@ -519,7 +550,7 @@
 }
 
 .earningsTotal {
-  background: rgba(255, 107, 53, 0.08);
+  background: rgba(41, 121, 255, 0.08);
   border-bottom: none !important;
 }
 
@@ -553,7 +584,7 @@
 }
 
 .techCallout {
-  background: linear-gradient(135deg, rgba(0, 212, 255, 0.08) 0%, rgba(255, 107, 53, 0.08) 100%);
+  background: linear-gradient(135deg, rgba(41, 121, 255, 0.08) 0%, rgba(41, 121, 255, 0.08) 100%);
   border: 1px solid rgba(255,255,255,0.1);
   border-radius: 20px;
   padding: 3rem;
@@ -587,8 +618,8 @@
 }
 
 .phaseActive {
-  border-color: rgba(0, 212, 255, 0.35);
-  background: rgba(0, 212, 255, 0.05);
+  border-color: rgba(41, 121, 255, 0.35);
+  background: rgba(41, 121, 255, 0.05);
 }
 
 .phaseNum {
@@ -664,7 +695,7 @@
 .finalCtaBg {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at center, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+  background: radial-gradient(ellipse at center, rgba(41, 121, 255, 0.1) 0%, transparent 70%);
 }
 
 /* ── FOOTER ──────────────────────────────────────────────────────────────── */
